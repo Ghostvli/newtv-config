@@ -1,9 +1,9 @@
-//      >>> 自动更新于：2026-12-04 01:47:11 <<<
+//      >>> 自动更新于：2026-12-04 18:06:07 <<<
 //     由 GitHub Actions 定时解密生成，请勿手动修改本文件
 
 //     当前接口：http://www.饭太硬.cc/tv
 {
-    "spider": "https://xiuxiu-pro-new.meitudata.com/posters/daea11471ed95aa3b2e47092a31ebf97.jpg;md5;dfd864bebe16bc5a121ef1f008430bb2",
+    "spider": "https://xiuxiu-pro-new.meitudata.com/posters/94dd5c06a7edbcfa393025e969df9c36.jpg;md5;5016465ca87e33ac85c3d8468a44fcd5",
     "wallpaper": "https://动态壁纸.饭.eu.org/",
     "sites": [
         {
@@ -16,7 +16,7 @@
         },
         {
             "key": "点我切源",
-            "name": "片单┃ <Fix瓜子>",
+            "name": "片单┃ <Fix AI>",
             "type": 3,
             "api": "csp_DouDouGuard",
             "indexs": 1,
@@ -47,7 +47,7 @@
             "timeout": 30,
             "searchable": 1,
             "quickSearch": 1,
-            "changeable": 1,
+            "changeable": 0,
             "ext": {
                 "Cloud-drive": "tvfan/Cloud-drive.txt"
             }
