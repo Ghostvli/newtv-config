@@ -1,9 +1,9 @@
-//      >>> 自动更新于：2026-12-18 18:17:49 <<<
+//      >>> 自动更新于：2026-12-19 01:20:58 <<<
 //     由 GitHub Actions 定时解密生成，请勿手动修改本文件
 
 //     当前接口：http://www.饭太硬.cc/tv
 {
-    "spider": "https://xiuxiu-pro-new.meitudata.com/posters/0ad43e51fb72528553afaed4498ae5a0.jpg;md5;e92ad96b0da5e4f352274fd3432d7206",
+    "spider": "https://xiuxiu-pro-new.meitudata.com/posters/0b76022b40d97b59f95bc5644d27b483.jpg;md5;5824bf48209d28ca252217139d4cbdb7",
     "wallpaper": "https://动态壁纸.饭.eu.org/",
     "sites": [
         {
@@ -647,7 +647,7 @@
             "logo": "https://gh-proxy.org/https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/{name}.png"
         },
         {
-            "name": "Supprise0901",
+            "name": "Supprise",
             "type": 0,
             "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
             "playerType": 2
