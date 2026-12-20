@@ -36,12 +36,17 @@ jobs:
             --url "http://www.饭太硬.cc/tv" \
             --output home.json \
             --zte zte-home.json
+          # sdcmcc.json：山东移动打头 + 饭太硬全部站点（不要和园/老家 ZTE）
+          python update_config.py \
+            --url "http://www.饭太硬.cc/tv" \
+            --output sdcmcc.json \
+            --zte sdcmcc-merge.json
 
       - name: 提交并推送（有变化时）
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add NewTV.json home.json
+          git add NewTV.json home.json sdcmcc.json
           if git diff --cached --quiet; then
             echo "配置无变化，跳过提交"
           else
