@@ -1,7 +1,18 @@
 {
-  "sites": [],
+  "sites": [
+    {
+      "key": "csp_SDCMCCSpider",
+      "name": "山东移动",
+      "type": 3,
+      "api": "csp_SDCMCCSpider",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": "6K2S9D5F0G3H7J1L8Z4X6C2V9B5N1M7Q3W0E6R2T9Y4U1I7O3P5A8S2D0F7G1H9J3L6Z2X5C8V1B4N7M9Q2W5R0T6Y1U3I8O2P7A4S0D9F3G5H1J7L2Z8X1C6V3B9N5M2Q7W0R4T9Y1U6I3O8P2A5S7D0F1G9H3J6L2Z5X8C1V4B7N9M3Q6W2R0T5Y7U1I4O9P2A8S3D0F5G7H1J2L9Z6X1C4V8B3N7M5Q0W9R2T4Y1U7I3O9A5D2G8H4J1L0Z7X"
+    }
+  ],
   "lives": [],
   "remove_site_keys": [
+    "csp_SDCMCCSpider",
     "csp_SDCMCCJNSpider"
   ]
 }
